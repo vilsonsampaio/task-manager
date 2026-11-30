@@ -4,7 +4,7 @@
   // Caso o usuário não esteja logado, redireciona para o index
   include('./php/db/verificar_login.php');
 
-  $id_task = $_GET['id_task'];
+  $id_task = (int) $_GET['id_task'];
 
   // Pegando os dados da tarefa para inserir automaticamente no formulário
   $query = "SELECT * FROM task where id_task = '$id_task'";
